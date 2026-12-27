@@ -1,4 +1,4 @@
-const CACHE = 'ghost-notebook-v6.5.3-1'
+const CACHE = 'ghost-notebook-v6.5.4-1'
 const ASSETS = [
   './',
   './index.html',
